@@ -1,0 +1,92 @@
+[
+  {
+    "id": 2,
+    "titulo": "Este es el que edite",
+    "descripcion": "de buscar tarea",
+    "estado": 3,
+    "vencimiento": null,
+    "creacion": "2026-11-17T02:39:51.370Z",
+    "edicion": "2026-11-19T21:15:32.733Z",
+    "dificultad": 2
+  },
+  {
+    "id": 4,
+    "titulo": "Ir alcentro",
+    "descripcion": "",
+    "estado": 2,
+    "vencimiento": "2027-01-09T03:00:00.000Z",
+    "creacion": "2026-11-17T02:40:20.317Z",
+    "edicion": "2026-11-17T21:15:39.409Z",
+    "dificultad": 3
+  },
+  {
+    "id": 5,
+    "titulo": "estudiar mates",
+    "descripcion": "m",
+    "estado": 1,
+    "vencimiento": "2027-09-01T03:00:00.000Z",
+    "creacion": "2026-11-17T21:14:14.756Z",
+    "edicion": "2026-11-17T21:14:14.756Z",
+    "dificultad": 1
+  },
+  {
+    "id": 7,
+    "titulo": "estudiar java",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": null,
+    "creacion": "2026-11-26T23:02:44.379Z",
+    "edicion": "2026-11-26T23:02:44.379Z",
+    "dificultad": 1
+  },
+  {
+    "id": 8,
+    "titulo": "entregar tp java",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": null,
+    "creacion": "2026-11-26T23:02:59.089Z",
+    "edicion": "2026-11-26T23:02:59.089Z",
+    "dificultad": 1
+  },
+  {
+    "id": 9,
+    "titulo": "estudiar ingles",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": null,
+    "creacion": "2026-11-26T23:03:17.573Z",
+    "edicion": "2026-11-26T23:03:17.574Z",
+    "dificultad": 1
+  },
+  {
+    "id": 10,
+    "titulo": "repasar vocabulario ingles",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": null,
+    "creacion": "2026-11-26T23:03:38.536Z",
+    "edicion": "2026-11-26T23:03:38.536Z",
+    "dificultad": 1
+  },
+  {
+    "id": 11,
+    "titulo": "examen final ingles",
+    "descripcion": "eportfolio",
+    "estado": 2,
+    "vencimiento": null,
+    "creacion": "2026-11-28T04:16:51.815Z",
+    "edicion": "2026-11-28T04:24:45.085Z",
+    "dificultad": 3
+  },
+  {
+    "id": 12,
+    "titulo": "Hacer el readme ",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": "2026-11-30T03:00:00.000Z",
+    "creacion": "2026-11-28T17:53:56.798Z",
+    "edicion": "2026-11-28T17:53:56.798Z",
+    "dificultad": 1
+  }
+]
