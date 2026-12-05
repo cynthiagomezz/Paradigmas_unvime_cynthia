@@ -10,34 +10,24 @@
     "dificultad": 2
   },
   {
-    "id": 4,
-    "titulo": "Ir alcentro",
-    "descripcion": "",
-    "estado": 2,
-    "vencimiento": "2027-01-09T03:00:00.000Z",
-    "creacion": "2026-11-17T02:40:20.317Z",
-    "edicion": "2026-11-17T21:15:39.409Z",
-    "dificultad": 3
-  },
-  {
     "id": 5,
     "titulo": "estudiar mates",
     "descripcion": "m",
-    "estado": 1,
+    "estado": 2,
     "vencimiento": "2027-09-01T03:00:00.000Z",
     "creacion": "2026-11-17T21:14:14.756Z",
-    "edicion": "2026-11-17T21:14:14.756Z",
-    "dificultad": 1
+    "edicion": "2026-12-05T03:24:43.548Z",
+    "dificultad": 3
   },
   {
     "id": 7,
     "titulo": "estudiar java",
     "descripcion": "",
-    "estado": 1,
+    "estado": 3,
     "vencimiento": null,
     "creacion": "2026-11-26T23:02:44.379Z",
-    "edicion": "2026-11-26T23:02:44.379Z",
-    "dificultad": 1
+    "edicion": "2026-12-05T03:23:39.411Z",
+    "dificultad": 3
   },
   {
     "id": 8,
@@ -87,6 +77,16 @@
     "vencimiento": "2026-11-30T03:00:00.000Z",
     "creacion": "2026-11-28T17:53:56.798Z",
     "edicion": "2026-11-28T17:53:56.798Z",
+    "dificultad": 1
+  },
+  {
+    "id": 13,
+    "titulo": "Examen final",
+    "descripcion": "",
+    "estado": 1,
+    "vencimiento": "2026-12-13T03:00:00.000Z",
+    "creacion": "2026-12-05T03:20:53.760Z",
+    "edicion": "2026-12-05T03:20:53.760Z",
     "dificultad": 1
   }
 ]

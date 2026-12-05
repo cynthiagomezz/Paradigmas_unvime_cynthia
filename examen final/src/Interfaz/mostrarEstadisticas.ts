@@ -27,7 +27,7 @@ export const mostrarEstadisticas=async(tareas:Tarea[])=>{
     console.log("[2] Ver estadistica por estados");
     console.log("[3] Ver estadisticas por dificultad");
     console.log("[4] Informe general de estadisticas");
-    let opc = Number( await preguntar("Ingrese una opcion:"));
+    let opc = Number( await preguntar("Ingrese una opcion: "));
     while(!Number.isInteger(opc)|| opc > 4|| opc <0 ){
         opc= Number(await preguntar("Ingrese una opcion valida: "));
     }
@@ -36,13 +36,30 @@ export const mostrarEstadisticas=async(tareas:Tarea[])=>{
     }
     if(opc === 1){
         console.log(`La cantidad de tareas es: ${obtenerTotalTareas(tareas)}`);
-        return tareas;
+        let opc = await preguntar("[0] Volver: ");
+        while(Number(opc) !== 0){
+            opc = await preguntar ("[0] Ingrese 0 para volver: ");
+        }
+        if(Number(opc) === 0){
+            return tareas;
+        }
     }
     if(opc === 2){
+        
         estadosEstadistica(tareas);
+        let opc = await preguntar("[0] Volver: ");
+        while (Number(opc) !== 0){
+            opc = await preguntar("[0] Ingrese 0 para volver al menu principal: ");
+        }
+        return tareas;
     }
     if(opc === 3 ){
         dificultadEstadistica(tareas);
+        let opc = await preguntar("[0] Volver: ");
+        while (Number(opc) !== 0){
+            opc = await preguntar("[0] Ingrese 0 para volver al menu principal: ");
+        }
+        return tareas;
     }
     if(opc === 4){
         console.log("ESTADISTICAS GENERALES\n");
@@ -53,5 +70,11 @@ export const mostrarEstadisticas=async(tareas:Tarea[])=>{
 
         console.log("PORCENTAJE DE TAREAS POR DIFICULTAD: \n"),
         dificultadEstadistica(tareas);
+
+        let opc = await preguntar("[0] Volver: ");
+        while (Number(opc) !== 0){
+            opc = await preguntar("[0] Ingrese 0 para volver al menu principal: ");
+        }
+        return tareas;
     }
 }

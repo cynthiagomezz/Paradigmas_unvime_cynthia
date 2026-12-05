@@ -11,8 +11,12 @@ export const editarTarea = async ( encontrada:Tarea):Promise<Tarea>=>{
     console.log(`Titulo: ${encontrada.getTitulo()}`);
     let nuevoTitulo:string = await preguntar("Ingrese un nuevo titulo o enter para dejar el titulo original: ");
     if(nuevoTitulo.trim() != ""){
-        while(!validarTitulo(nuevoTitulo)){
+        while(!validarTitulo(nuevoTitulo) ){
             nuevoTitulo = await preguntar("El titulo debe tener al menos 5 caracteres y maximo 100 caracteres: ");
+
+            if(nuevoTitulo.trim() === ""){
+                break;
+            }
         }
     }
     console.log(`Descripcion: ${encontrada.getDescripcion()}`);
