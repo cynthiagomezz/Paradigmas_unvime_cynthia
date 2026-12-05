@@ -7,7 +7,7 @@ import { mostrarEstadisticas } from "./Interfaz/mostrarEstadisticas.js";
 import {leerDatos, guardarDatosJson} from "./Infraestructura/archivos.js";
 import { mainConsultas } from "./Interfaz/consultasMenu.js";
 
-export let tareas:Tarea[]=[];
+let tareas:Tarea[]=[];
 
 
 //FUNCION PRINCIPAL
